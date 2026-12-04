@@ -81,3 +81,4 @@ document.querySelector('#showMore').onclick=e=>{const expanded=e.target.getAttri
 const menu=document.querySelector('.menu'),nav=document.querySelector('.nav');menu.onclick=()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))};nav.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')};document.querySelector('#inquiry').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);location.href='mailto:mrretouch05@gmail.com?subject='+encodeURIComponent('Retouching project inquiry')+'&body='+encodeURIComponent(`Name: ${d.get('name')}\nEmail: ${d.get('email')}\n\n${d.get('message')}`)};
 </script>
 </body></html>
+<!-- deployed Fri Dec  4 05:44:53 PST 2026 -->
