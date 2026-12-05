@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mrretouch05.netlify.app/sitemap.xml
+Sitemap: https://mohsinzohaaan.github.io/mrretouch-site/sitemap.xml
